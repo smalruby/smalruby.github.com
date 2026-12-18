@@ -122,6 +122,8 @@ footer .wrap{display:grid;gap:10px}
 .chara.off,.chara-say.off{display:none}
 .chara-say{position:fixed;left:0;top:0;z-index:4;pointer-events:none;background:#fff;color:#1F2A24;border:2px solid #1F2A24;border-radius:14px;padding:2px 10px;font:700 13px/1.5 "M PLUS Rounded 1c",sans-serif;white-space:nowrap;opacity:0;transition:opacity .3s}
 .chara-say.show{opacity:1}
+/* スマホ（指で操作する端末・狭い画面）では、キャラクターが文字を隠すので出さない */
+@media(hover:none),(pointer:coarse),(max-width:600px){.chara,.chara-say,.chara-toggle{display:none!important}}
 
 
 @media(max-width:980px){.grid3{grid-template-columns:minmax(0,1fr)}}
