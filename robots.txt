@@ -1,5 +1,3 @@
 # robotstxt.org/
 
 User-agent: *
-
-Sitemap: https://smalruby.jp/sitemap.xml
