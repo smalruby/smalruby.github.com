@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライバシーポリシー｜NPO 法人 Ruby プログラミング少年団</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NSWL8QGH');</script>
+<!-- End Google Tag Manager -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+/* コーポレートカラー（シャツの緑を少し深くしたもの） */
+--green:#067A36;      /* 面・帯の色 */
+--green-ink:#056B2F;  /* 白い文字をのせるボタン */
+--green-deep:#04592A; /* 白地の上のリンク・見出しの線 */
+--accent:#FFD43B;     /* はっちの黄。いちばん押してほしいボタン */
+--bg:light-dark(#ffffff,#121814);
+--soft:light-dark(#EEF6F0,#18221B);
+--ink:light-dark(#1F2A24,#E8F0EA);
+--sub:light-dark(#4F5E55,#B4C2B8);
+--line:light-dark(rgba(0,0,0,.14),rgba(255,255,255,.18));
+--link:light-dark(var(--green-deep),#7FD7A0);
+--gap:28px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"M PLUS Rounded 1c","Noto Sans JP",sans-serif;font-weight:800;line-height:1.3;margin:0 0 .5em}
+h1{font-size:clamp(28px,4.6vw,46px)}h2{font-size:clamp(22px,3vw,30px)}h3{font-size:19px}
+.en{display:block;font-family:"M PLUS Rounded 1c",sans-serif;font-size:14px;letter-spacing:.12em;color:var(--green);font-weight:800;margin-bottom:2px}
+a{color:var(--link)}
+button,select{font:inherit;font-size:16px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+
+
+
+/* サイトの頭 */
+.site-head{border-bottom:1px solid var(--line);background:var(--bg)}
+.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"M PLUS Rounded 1c";font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;line-height:1.25}
+.logo img{width:46px;height:46px}
+.logo small{display:block;font-size:12px;color:var(--sub);font-weight:500}
+.nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-left:auto;font-size:14px;align-items:center}
+@media(min-width:1100px){.logo{font-size:17px}.logo small{display:none}}
+.nav a{color:var(--ink);text-decoration:none}
+.nav a:hover{color:var(--green)}
+
+section.band{padding:calc(var(--gap)*2.2) 0;position:relative}
+section.alt{background:var(--soft)}
+.hero{background:var(--green);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero .en{color:#fff;opacity:.85}
+.hero p.lead{font-size:18px;max-width:32em}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;margin:8px 10px 0 0;border:0;cursor:pointer}
+.cta.pri{background:var(--accent);color:#1F2A24}
+.cta.sec{background:transparent;color:#fff;border:2px solid #fff}
+.cta.solid{background:var(--green-ink);color:#fff}
+.cta.line{background:transparent;color:var(--link);border:2px solid currentColor}
+.cta.sm{min-height:40px;padding:0 16px;font-size:15px;margin:0}
+.pic{margin:0;position:relative}.pic img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.22)}
+.pic .bee{position:absolute;width:22%;left:-6%;bottom:-10%;box-shadow:none;border-radius:0;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.cardpic{display:block;width:calc(100% + 48px);margin:-24px -24px 16px;aspect-ratio:16/9;object-fit:cover;border-radius:16px 16px 0 0}
+.card{overflow:hidden}
+.photo{aspect-ratio:4/3;border-radius:18px;background:rgba(255,255,255,.14);border:2px dashed rgba(255,255,255,.6);display:grid;place-items:center;text-align:center;padding:16px;position:relative}
+.photo img{width:min(60%,220px);height:auto}
+.photo span{font-size:13px;opacity:.9}
+
+/* 実績 */
+.grid2,.grid3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px}
+section.alt .card{background:light-dark(#fff,#121814)}
+.num{font-family:"M PLUS Rounded 1c";font-weight:800;color:var(--green);font-size:clamp(32px,3.6vw,44px);line-height:1.1}
+.num small{display:block;font-size:15px;margin-top:4px;color:var(--ink)}
+.card .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--green);margin-bottom:6px}
+.card p{margin:.4em 0 .8em}
+
+/* 開催日 */
+.events{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.events li{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.date{font-family:"M PLUS Rounded 1c";font-weight:800;line-height:1.15;text-align:center}
+.date b{display:block;font-size:30px;color:var(--green)}
+.date span{font-size:13px;color:var(--sub)}
+.place{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;margin-right:6px}
+.place.matsue{background:var(--green);color:#fff}
+.place.online{background:light-dark(#E3ECF9,#1d2a3d);color:light-dark(#1E4E8C,#a9c8f2)}
+.events .meta{font-size:14px;color:var(--sub)}
+.how{font-size:14px;color:var(--sub);margin-top:14px}
+
+table.info{border-collapse:collapse;width:100%;font-size:15px;background:var(--bg)}
+table.info th,table.info td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top}
+table.info th{width:9em;color:var(--sub);font-weight:700;white-space:nowrap}
+table.info ul{margin:0;padding-left:1.2em}
+.motto{border-left:6px solid var(--green);padding:6px 0 6px 16px;margin:0 0 22px;font-family:"M PLUS Rounded 1c";font-weight:800;font-size:clamp(18px,2.4vw,22px);line-height:1.6}
+ul.bs{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:2px 16px;padding-left:1.2em;margin:6px 0}ul.bs span{font-size:13px;color:var(--sub)}
+.star-card{margin-top:20px}
+table.fees{font-size:14px;margin:6px 0}table.fees th{width:auto;padding:7px 8px}table.fees td{padding:7px 8px}
+.archive{display:flex;flex-wrap:wrap;gap:8px}
+.archive a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;color:var(--ink);font-size:15px;background:var(--bg)}
+.note{font-size:14px;color:var(--sub)}
+.cta:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chara-toggle{background:none;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:4px 14px;min-height:36px;cursor:pointer;font-size:13px}
+footer{background:light-dark(#1F2A24,#070a08);color:#ddd;font-size:14px;padding:30px 0}
+footer a{color:#fff}
+footer .wrap{display:grid;gap:10px}
+
+/* 公式キャラクター（マウスを追いかける） */
+.chara{position:fixed;left:0;top:0;z-index:4;pointer-events:none;height:84px;width:auto;will-change:transform;filter:drop-shadow(0 3px 3px rgba(0,0,0,.18))}
+.chara.off,.chara-say.off{display:none}
+.chara-say{position:fixed;left:0;top:0;z-index:4;pointer-events:none;background:#fff;color:#1F2A24;border:2px solid #1F2A24;border-radius:14px;padding:2px 10px;font:700 13px/1.5 "M PLUS Rounded 1c",sans-serif;white-space:nowrap;opacity:0;transition:opacity .3s}
+.chara-say.show{opacity:1}
+
+
+@media(max-width:980px){.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.hero .wrap,.grid2{grid-template-columns:minmax(0,1fr)}.nav{margin-left:0}.events li{grid-template-columns:5em minmax(0,1fr)}.events li .act{grid-column:1/-1}}
+@media(max-width:600px){table.info th{width:6.5em;white-space:normal}}
+@media(prefers-reduced-motion:no-preference){.cta{transition:transform .15s}.cta:hover{transform:translateY(-2px)}}
+</style>
+<style>main.band{padding:48px 0 72px}.policy{max-width:52em}.policy h1{margin-top:.2em}.policy h2{font-size:20px;margin-top:1.6em}.policy ul{padding-left:1.4em}</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NSWL8QGH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="/#top"><img src="/assets/2026/img/hatti.png" alt="">NPO 法人 Ruby プログラミング少年団<small>Ruby Programming Shounendan</small></a>
+    <nav class="nav" aria-label="サイトの案内"><a href="/#about">私たちについて</a><a href="/#works">活動</a><a href="/#dojo">CoderDojo しまね</a><a href="/#history">これまでの活動</a><a href="/#contact">お問い合わせ</a><a href="/#support">ご支援</a><a class="cta pri sm" href="/#dojo">CoderDojo に申し込む</a></nav>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap policy">
+    <span class="en">PRIVACY POLICY</span>
+    <h1>プライバシーポリシー</h1>
+    <p>NPO 法人 Ruby プログラミング少年団（以下「当法人」）は、CoderDojo しまねの運営などの活動でお預かりする個人情報を、次のとおり大切に扱います。プログラミング環境「スモウルビー」（smalruby.app）の利用についての決まりは、スモウルビーの利用規約・プライバシーポリシーをご覧ください。</p>
+
+    <h2>1. お預かりする情報</h2>
+    <ul>
+      <li>CoderDojo しまねへの申し込み：参加する方と保護者の方のお名前、学年、連絡先など、申し込みのフォームでお聞きすること</li>
+      <li>入会の申し込み：入会申込のフォームでお聞きすること（正会員の方は、住所と電話番号を含みます）</li>
+      <li>お問い合わせ・お知らせのメール：お名前、メールアドレス、お問い合わせの内容</li>
+      <li>このサイトの利用：見たページ、押したボタン、おおよその地域、端末やブラウザの種類（下の「アクセス解析」）</li>
+    </ul>
+
+    <h2>2. 使う目的</h2>
+    <ul>
+      <li>CoderDojo しまねの受付、ご連絡、当日の運営のため</li>
+      <li>会員の管理、総会のご案内、法律で求められる書類（社員名簿など）を作るため</li>
+      <li>お問い合わせへの返事と、イベントのお知らせを送るため</li>
+      <li>このサイトと活動をよりよくするため（個人を特定しない形で使います）</li>
+    </ul>
+
+    <h2>3. ほかへの提供</h2>
+    <p>法律で求められるときを除き、ご本人の同意なく、ほかの人や団体にお渡しすることはありません。</p>
+
+    <h2>4. 使っているサービス</h2>
+    <p>申し込みとお知らせには、Google のサービス（Google フォーム、Google グループ）を使っています。お預かりした情報は、これらのサービスの中に保管されます。</p>
+    <p>トップページの CoderDojo しまねの開催日は、Google カレンダーから読み込んで表示しています。このとき、お使いのブラウザから Google に接続します。</p>
+
+    <h2>5. アクセス解析</h2>
+    <p>このサイトでは、利用のようすを知るために、Google アナリティクス 4 と Google タグ マネージャーを使っています。これらは Cookie を使って、見たページ、押したボタン、おおよその地域、端末やブラウザの種類などを集めます。お名前やメールアドレスなど、個人を特定する情報は送りません。集めた情報の扱いは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のポリシー</a>をご覧ください。集めてほしくない方は、ブラウザで Cookie を止めるか、<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">Google アナリティクス オプトアウト アドオン</a>を使ってください。</p>
+
+    <h2>6. 保管と消去</h2>
+    <p>お預かりした情報は、目的に必要なあいだだけ保管し、要らなくなったら消去します。ご本人から、見せてほしい・直してほしい・消してほしいとお申し出があれば、ご本人であることを確かめたうえで対応します。</p>
+
+    <h2>7. お問い合わせ</h2>
+    <p>個人情報の扱いについてのお問い合わせは、contact at smalruby dot jp（@ を at、. を dot に置きかえています）までお願いします。</p>
+
+    <p class="note">制定：2026 年 12 月　NPO 法人 Ruby プログラミング少年団</p>
+    <p><a class="cta line sm" href="/">トップへ戻る</a></p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><a href="/#about">私たちについて</a> ・ <a href="/#works">活動</a> ・ <a href="/#dojo">CoderDojo しまね</a> ・ <a href="/#history">これまでの活動</a> ・ <a href="/#support">ご支援（寄付・会員）</a> ・ <a href="/#contact">お問い合わせ</a> ・ <a href="/privacy.html">プライバシーポリシー</a></div>
+    <div><a href="https://x.com/smalruby" target="_blank" rel="noopener">X</a> ・ <a href="https://www.facebook.com/smalruby" target="_blank" rel="noopener">Facebook</a> ・ <a href="https://github.com/smalruby/smalruby3-editor" target="_blank" rel="noopener">GitHub</a></div>
+    <div style="font-size:12px;opacity:.85">コーポレートマーク「はっち」：Copyright © Hikari Arakawa (Ruby Programming Shounendan and Smalruby) 2013 ・ 公式キャラクター「シマラビ」「シマネコ」</div>
+    <div>© NPO 法人 Ruby プログラミング少年団</div>
+  </div>
+</footer>
+</body>
+</html>
