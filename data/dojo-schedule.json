@@ -27,8 +27,8 @@
     }
   },
   "events": [
-    { "date": "2027-01-30", "start": "09:00", "end": "12:30", "venues": ["matsue", "online"], "status": "scheduled" },
-    { "date": "2027-02-27", "start": "09:00", "end": "12:30", "venues": ["matsue", "online"], "status": "scheduled" },
-    { "date": "2027-03-27", "start": "09:00", "end": "12:30", "venues": ["matsue", "online"], "status": "scheduled" }
+    { "date": "2027-01-30", "start": "09:30", "end": "11:30", "venues": ["matsue", "online"], "status": "scheduled" },
+    { "date": "2027-02-27", "start": "09:30", "end": "11:30", "venues": ["matsue", "online"], "status": "scheduled" },
+    { "date": "2027-03-27", "start": "09:30", "end": "11:30", "venues": ["matsue", "online"], "status": "scheduled" }
   ]
 }
