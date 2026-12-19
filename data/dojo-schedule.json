@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19",
+  "timeZone": "Asia/Tokyo",
+  "calendar": {
+    "id": "c_classroom285be219@group.calendar.google.com",
+    "name": "CoderDojoしまね・松江会場/オンライン"
+  },
+  "venues": {
+    "matsue": {
+      "name": "松江会場",
+      "place": "松江オープンソースラボ（松江駅前テルサ別館）",
+      "form": {
+        "id": "1TA8eJJeSPs5fDVNQ6KFN761GikyBpMPpusM8ZVtUYB0",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfv9qYkm_rn6T1TtAYMxJa_YZ2jR_U5xAv7ybFejo0-218GZw/viewform",
+        "dateItemId": "2dc279f6"
+      }
+    },
+    "online": {
+      "name": "オンライン",
+      "place": "Google Meet（松江会場と同じ時間）",
+      "form": {
+        "id": "1-gLqfpU9Kt1IOgMZeAaS5SHnewUT7laayA-uOkh4qQ8",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQ82bi3pPRZUcMtcMpp7vLYupmhDgtFBQltKM_Us_F0MTZPw/viewform",
+        "dateItemId": "7b3994fd"
+      }
+    }
+  },
+  "events": [
+    { "date": "2027-01-30", "start": "09:00", "end": "12:30", "venues": ["matsue", "online"], "status": "scheduled" },
+    { "date": "2027-02-27", "start": "09:00", "end": "12:30", "venues": ["matsue", "online"], "status": "scheduled" },
+    { "date": "2027-03-27", "start": "09:00", "end": "12:30", "venues": ["matsue", "online"], "status": "scheduled" }
+  ]
+}
