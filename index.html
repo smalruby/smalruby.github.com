@@ -344,27 +344,55 @@ function jst(iso) {
   const v = t => (parts.find(p => p.type === t) || {}).value;
   return {m: Number(v('month')), d: Number(v('day')), w: v('weekday'), hm: `${Number(v('hour'))}:${v('minute')}`};
 }
-if (CAL_KEY) {
+// 読みに行くのは、開催日の欄が画面に出たときで、人が見ているときだけ。
+// クローラーや自動操作のブラウザでは読まない（「毎月 1 回」のまま）。
+// 読んだ予定はこのブラウザに 1 時間だけ覚えておき、そのあいだは読み直さない。
+const CACHE_KEY = 'sjp-dojo-events';
+const CACHE_MS = 60 * 60 * 1000;
+const isBot = () => navigator.webdriver ||
+  /bot|crawl|spider|slurp|archiver|facebookexternalhit|embedly|preview|headless|lighthouse|pagespeed|phantom|curl|wget|python|java\/|go-http/i.test(navigator.userAgent);
+function show(items) {
+  const now = Date.now();
+  const ev = (items || []).find(e => e.status !== 'cancelled' && e.start &&
+    new Date((e.end && (e.end.dateTime || e.end.date)) || e.start.dateTime || e.start.date).getTime() > now);
+  if (!ev) return;
+  let day, time = '';
+  if (ev.start.dateTime) {
+    const s = jst(ev.start.dateTime), e = ev.end && ev.end.dateTime ? jst(ev.end.dateTime) : null;
+    day = s; time = e ? `${s.hm}〜${e.hm}` : `${s.hm}〜`;
+  } else {
+    const [y, m, d] = ev.start.date.split('-').map(Number);
+    day = {m, d, w: '日月火水木金土'[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]};
+  }
+  render([
+    {...day, place: 'matsue', time, where: WHERE},
+    {...day, place: 'online', time, where: '自宅から参加できます'}
+  ]);
+}
+function load() {
+  try {
+    const c = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
+    if (c && Date.now() - c.at < CACHE_MS) { show(c.items); return; }
+  } catch (e) {}
   const q = new URLSearchParams({key: CAL_KEY, timeMin: new Date().toISOString(), singleEvents: 'true', orderBy: 'startTime', maxResults: '5', fields: 'items(status,start,end)'});
   fetch(`https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(CAL_ID)}/events?${q}`)
     .then(r => r.ok ? r.json() : Promise.reject(new Error(String(r.status))))
     .then(data => {
-      const ev = (data.items || []).find(e => e.status !== 'cancelled' && e.start);
-      if (!ev) return;
-      let day, time = '';
-      if (ev.start.dateTime) {
-        const s = jst(ev.start.dateTime), e = ev.end && ev.end.dateTime ? jst(ev.end.dateTime) : null;
-        day = s; time = e ? `${s.hm}〜${e.hm}` : `${s.hm}〜`;
-      } else {
-        const [y, m, d] = ev.start.date.split('-').map(Number);
-        day = {m, d, w: '日月火水木金土'[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]};
-      }
-      render([
-        {...day, place: 'matsue', time, where: WHERE},
-        {...day, place: 'online', time, where: '自宅から参加できます'}
-      ]);
+      try { localStorage.setItem(CACHE_KEY, JSON.stringify({at: Date.now(), items: data.items || []})); } catch (e) {}
+      show(data.items);
     })
     .catch(() => {});
+}
+if (CAL_KEY && !isBot()) {
+  const target = document.getElementById('events');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) { io.disconnect(); load(); }
+    }, {rootMargin: '200px 0px'});
+    io.observe(target);
+  } else {
+    load();
+  }
 }
 
 // シマラビとシマネコを休ませる（このブラウザに覚える）
