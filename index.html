@@ -167,7 +167,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <img class="cardpic" src="/assets/2026/img/smalruby-class.jpg" alt="教室で、大人がホワイトボードのブロックを指し、子どもがノートパソコンでプログラムを作っているイラスト">
         <span class="tag">CoderDojo しまねの運営</span>
         <div class="num">毎月 1 回<small>無料で開催</small></div>
-        <p>松江駅前のテルサ別館で、無料のプログラミング教室「CoderDojo」を開いています。同じ時間にオンラインでも参加できます。いまは 4 名ほどが参加しています。興味のある方は、ぜひご参加ください。</p>
+        <p>松江オープンソースラボ（松江駅前テルサ別館）で、無料のプログラミング教室「CoderDojo」を開いています。同じ時間にオンラインでも参加できます。いまは 4 名ほどが参加しています。興味のある方は、ぜひご参加ください。</p>
         <a class="cta line sm" href="#dojo">開催日と申し込み</a>
       </div>
       <div class="card">
@@ -224,7 +224,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <tr><th>連絡先</th><td>contact at smalruby dot jp</td></tr>
       <tr><th>理念</th><td>小学 3 年生以上の子どもたちがプログラミングを学ぶための教材の開発・ワークショップの運営・ノウハウの提供を行い、プログラミングを学びたい子どもたちにとって最適な環境を提供する</td></tr>
       <tr><th>主な活動</th><td><ul>
-        <li>CoderDojo しまねの運営（毎月 1 回、松江駅前のテルサ別館とオンライン）</li>
+        <li>CoderDojo しまねの運営（毎月 1 回、松江オープンソースラボ（松江駅前テルサ別館）とオンライン）</li>
         <li>プログラミング環境「スモウルビー」の開発・運用</li>
         <li>小中学校のプログラミング授業のサポート（中学校の授業・小学校のプログラミングクラブの講師・中学校の先生向けの研修の講師）</li></ul></td></tr>
       <tr><th>沿革</th><td><ul>
@@ -330,12 +330,12 @@ const TIME = '9:00〜12:30';
 const now = new Date();
 const next = DATES.find(e => new Date(e.y, e.m - 1, e.d, 23, 59) >= now);
 const EVENTS = next ? [
-  {...next, place: 'matsue', time: TIME, where: '松江テルサ別館（松江駅前）'},
+  {...next, place: 'matsue', time: TIME, where: '松江オープンソースラボ（松江駅前テルサ別館）'},
   {...next, place: 'online', time: TIME, where: '自宅から参加できます'}
 ] : [];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const list = EVENTS.length ? EVENTS : [
-  {place:'matsue', time:'', where:'松江テルサ別館（松江駅前）'},
+  {place:'matsue', time:'', where:'松江オープンソースラボ（松江駅前テルサ別館）'},
   {place:'online', time:'', where:'松江会場と同じ時間に、自宅から参加できます'}
 ];
 document.getElementById('events').innerHTML = list.map(e => `<li>
