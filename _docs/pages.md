@@ -20,7 +20,11 @@
   - シマラビとシマネコ（`#rabi` `#cat`）。スマホと「動きを減らす」設定では動かない。
 - **頭と足**: どのページも同じ形（GTM・フォント・CSS・ナビ・足・スクリプト）。ナビは「学校の先生へ・CoderDojo しまね・ご支援・私たちについて・お問い合わせ」と黄の「スモウルビーを使う」。
 - **相談のフォーム**: 「NPO へのご相談」（Google フォーム。progshou が持つ）。ボタンは `data-ga="consult_form"`。URL を変えるときは全ページを直す。メールアドレスも「メールでも受け付けています」として残す。
-- **計測**: GTM（`GTM-NSWL8QGH`）→ GA4（smalruby.jp）。押された数を数えたいリンクには `data-ga="<名前>"` を付ける（GTM のクリックのトリガーで拾う）。
+- **計測**: GTM（`GTM-NSWL8QGH`）→ GA4（smalruby.jp）。押された数を数えたいリンクには `data-ga="<名前>"` を付ける。GTM を直す必要はない。
+  - GTM のトリガー「Click - data-ga のリンク」（リンクのクリック。変数「CTA - data-ga」が空でないとき）が、タグ「GA4 - cta_click」を動かし、GA4 にイベント `cta_click` を送る。パラメータは `cta`（`data-ga` の値）・`link_url`・`link_text`。
+  - GA4 では、カスタム ディメンション `cta`（イベントの範囲）で、ボタンごとの数を見る（レポートの「イベント」→ `cta_click`、または探索で `cta` を行に置く）。
+  - 名前は `<ページ>_<何>` の英小文字と `_`（例 `dojo_apply`・`teachers_book`）。同じ行き先でもページで分けたいときは名前を分ける。個人を特定する値は入れない。
+  - いまの名前: `consult_form`・`dojo_apply`・`dojo_line`・`dojo_map`・`support_join`・`teachers_assignments`・`teachers_book`・`teachers_school_setup`。
 
 ## 新しいページを足すとき
 
