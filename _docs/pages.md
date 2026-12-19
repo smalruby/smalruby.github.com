@@ -8,6 +8,7 @@
 | `/teachers/` | P2 先生 | 授業で使える教材・学校で使うための準備・授業と研修のサポート・書籍 |
 | `/coderdojo/` | P1 保護者 | 次の開催日・会場・どんなところ・1 日の流れ・作品・よくある質問・毎月のようす・メンター |
 | `/support/` | P3 支援者 | 賛助会員・1 年の費用・ご寄付・メンター・会員の種類・エンジニアの方へ |
+| `/en/` | P4 英語圏の開発者 | 英語の紹介。ブロックと Ruby が入れかわる動画・仕組み・授業での使われ方・オープンソースと Scratch への謝辞・私たちについて |
 | `/blog/` ほか | 昔の記録 | 2010〜2017 年のブログと資料（直さない） |
 
 ## 共通のもの
@@ -24,7 +25,7 @@
   - GTM のトリガー「Click - data-ga のリンク」（リンクのクリック。変数「CTA - data-ga」が空でないとき）が、タグ「GA4 - cta_click」を動かし、GA4 にイベント `cta_click` を送る。パラメータは `cta`（`data-ga` の値）・`link_url`・`link_text`。
   - GA4 では、カスタム ディメンション `cta`（イベントの範囲）で、ボタンごとの数を見る（レポートの「イベント」→ `cta_click`、または探索で `cta` を行に置く）。
   - 名前は `<ページ>_<何>` の英小文字と `_`（例 `dojo_apply`・`teachers_book`）。同じ行き先でもページで分けたいときは名前を分ける。個人を特定する値は入れない。
-  - いまの名前: `consult_form`・`dojo_apply`・`dojo_line`・`dojo_map`・`support_join`・`teachers_assignments`・`teachers_book`・`teachers_school_setup`。
+  - いまの名前: `consult_form`・`dojo_apply`・`dojo_line`・`dojo_map`・`support_join`・`en_try`・`en_star`・`en_issues`・`en_ja`・`teachers_assignments`・`teachers_book`・`teachers_school_setup`。
 
 ## 新しいページを足すとき
 
@@ -35,11 +36,20 @@
 4. `sitemap.xml` に URL を足す。
 5. 構造化データ（JSON-LD）が合うものがあれば足す（Organization・Event・FAQPage・Book など）。中身はページの文とそろえる。
 
-## 英語のページ（予定）
+## 英語のページ（`/en/`）
 
-- `/en/` に置き、`<html lang="en">`。日本語のページと `<link rel="alternate" hreflang="ja|en">` で結ぶ。
-- フォントは英字に合うものを足すか、本文は `system-ui` にする（M PLUS Rounded 1c は英字も出せる）。
-- ペルソナ（P4）を先に [personas.md](personas.md) に足してから作る。
+- `<html lang="en">`。トップ（`/`）と `<link rel="alternate" hreflang="ja|en|x-default">` で結ぶ（どちらのページにも書く）。
+- 本文の書体は `system-ui`（`html[lang="en"] body`）。
+- ナビは英語のページの中の節へのリンクと「日本語」（`/`）と「Try Smalruby」。日本語のページのナビは変えていない。
+- 主の行動は「Try Smalruby」（`https://smalruby.app/?locale=en`）、2 番手は GitHub の ★（[personas.md](personas.md) の P4）。
+- docs・教材が日本語であることを隠さずに書く。
+
+### Scratch の名前の使い方（商標）
+
+- 「Scratch」の名前・ロゴ・キャラクターは Scratch Foundation の商標で、許可なく派生した製品の宣伝に使えない（scratch-editor の `packages/scratch-gui/TRADEMARK`）。
+- そのため、**題名・見出し・説明文（description・og）・宣伝の文に「Scratch」を使わない**。「blocks」「block-based editor」と書く。
+- 「Scratch」の名前は、**出典と謝辞**（もとにしたソフトウェアであること・Scratch Foundation と関係が無いこと・Scratch への寄付）と、フッターの帰属の文にだけ使う。
+- 日本語のページも同じ考えで見直す（別の作業）。
 
 ## 準備中のもの（公開の前に外すか、つなぐ）
 

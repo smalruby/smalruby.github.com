@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smalruby — Blocks and real Ruby, side by side</title>
+<meta name="description" content="Smalruby is a free, open-source block-based editor that turns blocks into Ruby code and Ruby code back into blocks, right in the browser. Used in junior high school classes in Japan.">
+<link rel="canonical" href="https://smalruby.jp/en/">
+<link rel="alternate" hreflang="en" href="https://smalruby.jp/en/">
+<link rel="alternate" hreflang="ja" href="https://smalruby.jp/">
+<link rel="alternate" hreflang="x-default" href="https://smalruby.jp/">
+<meta property="og:title" content="Smalruby — Blocks and real Ruby, side by side">
+<meta property="og:description" content="A free, open-source block-based editor that turns blocks into Ruby and Ruby back into blocks, right in the browser.">
+<meta property="og:url" content="https://smalruby.jp/en/">
+<meta property="og:image" content="https://smalruby.jp/assets/2026/img/en-blocks-ruby.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Ruby Programming Shounendan">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NSWL8QGH');</script>
+<!-- End Google Tag Manager -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/2026/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Smalruby", "url": "https://smalruby.app/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://www.gnu.org/licenses/agpl-3.0.html", "isBasedOn": "https://github.com/scratchfoundation/scratch-editor", "codeRepository": "https://github.com/smalruby/smalruby3-editor", "author": {"@type": "NGO", "name": "Ruby Programming Shounendan", "url": "https://smalruby.jp/"}}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NSWL8QGH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="/en/"><img src="/assets/2026/img/hatti.png" alt="">Smalruby<small>by Ruby Programming Shounendan</small></a>
+    <nav class="nav" aria-label="Site"><a href="#how">How it works</a><a href="#classrooms">In classrooms</a><a href="#open-source">Open source</a><a href="#about">About us</a><a href="/" hreflang="ja" lang="ja" data-ga="en_ja">日本語</a><a class="cta pri sm" href="https://smalruby.app/?locale=en" data-ga="en_try">Try Smalruby</a></nav>
+  </div>
+</header>
+
+<section class="band hero stack">
+  <div class="wrap">
+    <div>
+      <span class="en">FREE · OPEN SOURCE · IN YOUR BROWSER</span>
+      <h1>Blocks and real Ruby, side by side.</h1>
+      <p class="lead">Smalruby is a block-based editor that turns your blocks into Ruby code, and your Ruby code back into blocks. Kids start with blocks and grow into text programming without leaving the editor.</p>
+      <a class="cta pri" href="https://smalruby.app/?locale=en" data-ga="en_try">Try Smalruby — no sign-up</a>
+      <a class="cta sec" href="https://github.com/smalruby/smalruby3-editor" target="_blank" rel="noopener" data-ga="en_star">★ Star on GitHub</a>
+      <ul class="facts">
+        <li><b>68,000+</b>active users in the last 90 days <span class="src">(Google Analytics, Dec 2026)</span></li>
+        <li><b>Classrooms</b>used in junior high school classes in Japan</li>
+        <li><b>AGPL-3.0</b>source code on GitHub</li>
+      </ul>
+    </div>
+    <figure class="demo">
+      <video class="shot" id="demo" src="/assets/2026/img/en-blocks-ruby.mp4" poster="/assets/2026/img/en-blocks-ruby.png" width="900" height="500" autoplay muted loop playsinline aria-describedby="demo-cap"></video>
+      <figcaption id="demo-cap">Change <code>move(10)</code> to <code>move(30)</code> in Ruby, and the block changes too.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <span class="en">HOW IT WORKS</span>
+    <h2>One program, two ways to read it</h2>
+    <p class="lead2">Every block has a Ruby method. Switch tabs and the same program appears as blocks or as Ruby. Edit either one, and the other follows.</p>
+    <div class="grid2">
+      <pre class="code" aria-label="Ruby code example"><code>when_flag_clicked do
+  say("Hello, Ruby!", 2)
+  loop do
+    move(10)
+    bounce_if_on_edge
+  end
+end</code></pre>
+      <table class="pair">
+        <thead><tr><th>Block</th><th>Ruby</th></tr></thead>
+        <tbody>
+          <tr><td>when green flag clicked</td><td><code>when_flag_clicked do</code></td></tr>
+          <tr><td>say Hello, Ruby! for 2 seconds</td><td><code>say("Hello, Ruby!", 2)</code></td></tr>
+          <tr><td>forever</td><td><code>loop do</code></td></tr>
+          <tr><td>move 10 steps</td><td><code>move(10)</code></td></tr>
+          <tr><td>if on edge, bounce</td><td><code>bounce_if_on_edge</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid3" style="margin-top:var(--gap)">
+      <div class="card">
+        <span class="tag">Ruby → Blocks</span>
+        <h3>Parsed in the browser</h3>
+        <p>Ruby code is parsed with <a href="https://github.com/ruby/prism" target="_blank" rel="noopener">Prism</a> compiled to WebAssembly, then turned into blocks. No server round trip.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Blocks → Ruby</span>
+        <h3>Readable Ruby</h3>
+        <p>Blocks become plain Ruby with <code>do … end</code>, methods and variables, so learners read the code they built.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Runs anywhere</span>
+        <h3>Just a browser</h3>
+        <p>Works on Chromebooks and school PCs with nothing to install. A desktop runtime (the <code>smalruby3</code> gem with SDL2) runs the same programs natively.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="classrooms">
+  <div class="wrap">
+    <span class="en">IN CLASSROOMS</span>
+    <h2>Made with teachers in Japan</h2>
+    <div class="grid2">
+      <div>
+        <p>Smalruby is used in junior high school technology classes across Japan. We teach classes ourselves in Matsue, run a free monthly CoderDojo, and build worksheets for teachers. The worksheets and most documents are in Japanese.</p>
+        <p>The editor itself is available in English and many other languages.</p>
+      </div>
+      <div class="card book">
+        <img src="/assets/2026/img/book-kirakira-ruby.jpg" alt="Cover of the book Kirakira Ruby Programming" width="150" height="214">
+        <div>
+          <h3>Kirakira Ruby Programming</h3>
+          <p>A beginners' book on Smalruby (Nikkei BP, in Japanese), supervised by Yukihiro "Matz" Matsumoto, the creator of Ruby.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="open-source">
+  <div class="wrap">
+    <span class="en">OPEN SOURCE</span>
+    <h2>Read the code, open an issue, send a PR</h2>
+    <div class="grid2">
+      <div class="card big-card">
+        <span class="tag">smalruby/smalruby3-editor</span>
+        <h3>A monorepo on GitHub</h3>
+        <p>The GUI (React), the VM, the renderer, the Ruby ⇄ blocks converter and the AWS CDK projects live in one repository under AGPL-3.0. A star helps other developers find it.</p>
+        <a class="cta solid sm" href="https://github.com/smalruby/smalruby3-editor" target="_blank" rel="noopener" data-ga="en_star">★ Star on GitHub</a>
+        <a class="cta line sm" href="https://github.com/smalruby/smalruby3-editor/issues" target="_blank" rel="noopener" data-ga="en_issues" style="margin-left:8px">Issues</a>
+      </div>
+      <div class="card">
+        <span class="tag">Thank you, Scratch</span>
+        <h3>Built on Scratch 3.0</h3>
+        <p>Smalruby is a fork of <a href="https://github.com/scratchfoundation/scratch-editor" target="_blank" rel="noopener">the Scratch editor</a> by the Scratch Foundation, and we keep merging their work. We are grateful for it. Smalruby is not affiliated with or endorsed by the Scratch Foundation. Scratch is free; please consider <a href="https://secure.donationpay.org/scratchfoundation/" target="_blank" rel="noopener">donating to Scratch</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="about">
+  <div class="wrap">
+    <span class="en">ABOUT US</span>
+    <h2>A nonprofit in Matsue, the city of Ruby</h2>
+    <p class="lead2">Smalruby is developed by Ruby Programming Shounendan, a nonprofit organization (NPO) in Matsue, Shimane, Japan. We started in 2014 and became an NPO in 2015.</p>
+    <a class="cta solid" href="https://smalruby.app/?locale=en" data-ga="en_try">Try Smalruby</a>
+    <a class="cta line" href="/" hreflang="ja" lang="ja" data-ga="en_ja">日本語のページ</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><a href="https://smalruby.app/?locale=en">Smalruby (smalruby.app)</a> ・ <a href="https://github.com/smalruby/smalruby3-editor" target="_blank" rel="noopener">GitHub</a> ・ <a href="https://x.com/smalruby" target="_blank" rel="noopener">X</a> ・ <a href="/" hreflang="ja" lang="ja">日本語</a></div>
+    <div style="font-size:12px;opacity:.85">Scratch is a project of the Scratch Foundation, in collaboration with the Lifelong Kindergarten Group at the MIT Media Lab.</div>
+    <div>© Ruby Programming Shounendan</div>
+  </div>
+</footer>
+<script>
+// 動きを減らす設定の人には、動画を自動で流さず、再生のボタンを出す
+(function(){var v=document.getElementById('demo');if(!v)return;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();v.controls=true;}})();
+</script>
+</body>
+</html>
