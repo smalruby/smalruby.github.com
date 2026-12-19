@@ -318,9 +318,21 @@ const FORM = {
   matsue: 'https://docs.google.com/forms/d/e/1FAIpQLSfv9qYkm_rn6T1TtAYMxJa_YZ2jR_U5xAv7ybFejo0-218GZw/viewform',
   online: 'https://docs.google.com/forms/d/e/1FAIpQLSeQ82bi3pPRZUcMtcMpp7vLYupmhDgtFBQltKM_Us_F0MTZPw/viewform'
 };
-// 次の開催日。日付が決まったら足す（m: 月, d: 日, w: 曜日, place: matsue / online）。
-// 空のあいだは、会場ごとの申し込みのボタンだけを出す。
-const EVENTS = [];
+// 開催日（Google カレンダー「CoderDojoしまね・松江会場/オンライン」から写す）。
+// 松江会場とオンラインは同じ日・同じ時間。過ぎた日は出さず、いちばん近い日だけを出す。
+// 先の日が無くなったら、会場ごとの申し込みのボタンだけを出す。
+const DATES = [
+  {y: 2027, m: 1, d: 30, w: '土'},
+  {y: 2027, m: 2, d: 27, w: '土'},
+  {y: 2027, m: 3, d: 27, w: '土'}
+];
+const TIME = '9:00〜12:30';
+const now = new Date();
+const next = DATES.find(e => new Date(e.y, e.m - 1, e.d, 23, 59) >= now);
+const EVENTS = next ? [
+  {...next, place: 'matsue', time: TIME, where: '松江テルサ別館（松江駅前）'},
+  {...next, place: 'online', time: TIME, where: '自宅から参加できます'}
+] : [];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const list = EVENTS.length ? EVENTS : [
   {place:'matsue', time:'', where:'松江テルサ別館（松江駅前）'},
