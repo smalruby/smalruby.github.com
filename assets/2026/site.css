@@ -165,3 +165,6 @@ footer .wrap{display:grid;gap:10px}
 .meter{font-family:"M PLUS Rounded 1c";font-weight:800;font-size:clamp(22px,3vw,28px);color:var(--green)}
 .lead2{max-width:46em}
 .pending{display:inline-block;font-size:13px;background:light-dark(#FFF4CC,#3a3214);color:light-dark(#5c4a00,#ffe08a);border-radius:6px;padding:2px 8px}
+/* 公式 LINE の友だち追加（LINE が配っているボタンの画像をそのまま使う。形・色を変えない） */
+.line-btn{display:inline-block;line-height:0}.line-btn img{height:36px;width:auto}
+.line-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:15px}
