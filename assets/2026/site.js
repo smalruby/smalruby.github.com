@@ -16,19 +16,15 @@ const box = document.getElementById('events');
 if (box) {
   const CAL_ID = 'c_classroom285be219@group.calendar.google.com';
   const CAL_KEY = 'AIzaSyAPTUjXwd-ox8I0Bbjx7NvryOaGIS6Eetg';
-  const FORM = {
-    matsue: 'https://docs.google.com/forms/d/e/1FAIpQLSfv9qYkm_rn6T1TtAYMxJa_YZ2jR_U5xAv7ybFejo0-218GZw/viewform',
-    online: 'https://docs.google.com/forms/d/e/1FAIpQLSeQ82bi3pPRZUcMtcMpp7vLYupmhDgtFBQltKM_Us_F0MTZPw/viewform'
-  };
-  const WHERE = {matsue: '松江オープンソースラボ（松江駅前テルサ別館）', online: '自宅から、Google Meet で参加できます'};
+  // 申し込みは 1 つのフォーム。会場（松江会場・オンライン）はフォームの中で選ぶ。
+  const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdy11aaJef8tRC3iClZ0QYyhd0NPPouRWEddwrfRIu2b5jfIw/viewform';
+  const WHERE = '松江オープンソースラボ（松江駅前テルサ別館）／自宅から Google Meet';
   const max = Number(box.dataset.max || 1);
   const render = days => {
-    const rows = [];
-    (days.length ? days : [null]).slice(0, max).forEach(d => ['matsue', 'online'].forEach(place => rows.push({d, place})));
-    box.innerHTML = rows.map(({d, place}) => `<li>
+    box.innerHTML = (days.length ? days : [null]).slice(0, max).map(d => `<li>
   <div class="date">${d ? `<b>${d.m}/${d.d}</b><span>(${d.w})</span>` : '<b style="font-size:22px">毎月</b><span>1 回</span>'}</div>
-  <div><span class="place ${place}">${place === 'matsue' ? '松江会場' : 'オンライン'}</span><b>CoderDojo しまね</b><div class="meta">${d && d.time ? esc(d.time) + '　' : ''}${esc(WHERE[place])}</div></div>
-  <div class="act"><a class="cta solid sm" href="${FORM[place]}" target="_blank" rel="noopener" data-ga="dojo_apply_${place}">申し込む</a></div>
+  <div><span class="place matsue">松江会場</span><span class="place online">オンライン</span><b>CoderDojo しまね</b><div class="meta">${d && d.time ? esc(d.time) + '　' : ''}${esc(WHERE)}</div></div>
+  <div class="act"><a class="cta solid sm" href="${FORM}" target="_blank" rel="noopener" data-ga="dojo_apply">申し込む</a></div>
 </li>`).join('');
   };
   render([]);
