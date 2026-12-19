@@ -1,4 +1,4 @@
-// smalruby.jp の 4 つのページ（トップ・先生の方へ・CoderDojo しまね・ご支援）で使うスクリプト。
+// smalruby.jp の 4 つのページ（トップ・学校の先生へ・CoderDojo しまね・ご支援）で使うスクリプト。
 // 素材の場所は、このファイルの置き場から決める（/assets/2026/）。
 {
 const ASSET = (document.currentScript && document.currentScript.src || '/assets/2026/site.js').replace(/site\.js(\?.*)?$/, '');
