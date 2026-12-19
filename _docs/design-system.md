@@ -77,6 +77,9 @@ smalruby.jp のすべてのページで使う、色・文字・余白（トー�
 | 書籍 | `.card.book` | 表紙・題名・著者・一言・紹介ページ |
 | 表 | `table.info` | 法人情報・会場・費用など、見出しと中身の組 |
 | 公式 LINE の友だち追加 | `.line-btn`（`.line-card`・`.line-row`） | CoderDojo のお知らせの受け取り口。ボタンは LINE が配っている画像（`assets/2026/img/line-add-friends.png`）をそのまま、高さ 36px で使う。形・色を変えない。画像はサイトに置き、LINE のサーバーから読まない |
+| 動画の見本 | `figure.demo` の `video.shot` | 画面の動きを見せるとき。`autoplay muted loop playsinline`・`poster` を付け、`figcaption` に何が起きるかを書く。「動きを減らす」設定では自動で流さず、操作の部品を出す。ヒーローで大きく見せるときは `section.band.hero.stack`（見出しの下に横いっぱい、最大 900px） |
+| コード | `pre.code` | プログラムの例。等幅、濃い地 |
+| 対応の表 | `table.pair` | ブロックと Ruby のように、2 つの書き方を並べる |
 | 準備中 | `.pending` | まだ用意できていないものの置き場。公開の前に外すか、つなぐ |
 
 ### ボタン

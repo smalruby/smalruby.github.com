@@ -168,3 +168,23 @@ footer .wrap{display:grid;gap:10px}
 /* 公式 LINE の友だち追加（LINE が配っているボタンの画像をそのまま使う。形・色を変えない） */
 .line-btn{display:inline-block;line-height:0}.line-btn img{height:36px;width:auto}
 .line-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:15px}
+/* ===== 英語のページ（/en/） ===== */
+/* 英字は system-ui のほうが読みやすい。見出しは日本語のページと同じ丸い書体 */
+html[lang="en"] body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans JP",sans-serif}
+html[lang="en"] .en{letter-spacing:.08em}
+/* エディターの画面 */
+.shot{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+/* コード（Ruby） */
+pre.code{margin:0;background:#1F2A24;color:#E8F0EA;border-radius:12px;padding:16px 18px;overflow-x:auto;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+/* ブロックと Ruby の対応 */
+table.pair{width:100%;border-collapse:collapse;font-size:15px}
+table.pair th,table.pair td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.pair th{font-size:13px;color:var(--sub)}
+table.pair td:first-child{font-weight:700}
+table.pair code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--link)}
+/* ヒーローの動画（ブロックと Ruby が行き来する様子） */
+.demo{margin:0}
+.demo figcaption{font-size:14px;margin-top:10px;opacity:.9}
+.demo code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.hero.stack .wrap{grid-template-columns:minmax(0,1fr)}
+.hero.stack .demo{max-width:900px}
