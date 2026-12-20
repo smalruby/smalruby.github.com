@@ -1,4 +1,4 @@
-// smalruby.jp の 4 つのページ（トップ・学校の先生へ・CoderDojo しまね・ご支援）で使うスクリプト。
+// smalruby.jp の新しいページ（トップ・学校の先生へ・CoderDojo しまね・ご支援・英語）で使うスクリプト。
 // 素材の場所は、このファイルの置き場から決める（/assets/2026/）。
 {
 const ASSET = (document.currentScript && document.currentScript.src || '/assets/2026/site.js').replace(/site\.js(\?.*)?$/, '');
@@ -176,6 +176,26 @@ if (toggle && document.getElementById('rabi')) {
     step(rabi, h.x, h.y + H, 0); step(cat, h.x - 80, h.y + H, 0);
   } else {
     requestAnimationFrame(tick);
+  }
+}
+
+// ===== どこまで読まれたか（節ごとの計測） =====
+// data-ga-section="<名前>" を付けた節が、初めて半分ほど画面に入ったときに 1 回だけ、
+// GTM へ {event: 'section_view', section: <名前>} を送る（GA4 のイベント section_view）。
+// 名前は <ページ>_<節> の英小文字と _。個人を特定する値は入れない。
+if ('IntersectionObserver' in window) {
+  const secs = document.querySelectorAll('[data-ga-section]');
+  if (secs.length) {
+    // 節の半分が見えたとき、または（節が画面より高くて半分が入りきらないときのため）画面の 4 割を節が占めたときに数える
+    const io = new IntersectionObserver(entries => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        if (e.intersectionRatio < 0.5 && e.intersectionRect.height < innerHeight * 0.4) continue;
+        io.unobserve(e.target);
+        (window.dataLayer = window.dataLayer || []).push({event: 'section_view', section: e.target.dataset.gaSection});
+      }
+    }, {threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5]});
+    secs.forEach(el => io.observe(el));
   }
 }
 }
