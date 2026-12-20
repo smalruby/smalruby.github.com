@@ -8,6 +8,9 @@
   - 保護者: 「松江 プログラミング教室」「CoderDojo 島根」「松江 子ども プログラミング」
   - 支援者: 法人名
 - Search Console に `smalruby.jp` と `smalruby.app` をドメインで登録している（DNS の TXT を消さない）。GA4 は smalruby.jp 用のプロパティがある。
+  - smalruby.jp の `sitemap.xml` は送信済み（読み込みは「成功しました」）。
+  - GA4 と Search Console は、どちらのドメインもリンクしている（smalruby.jp のプロパティ ↔ `smalruby.jp`、smalruby.app のプロパティ ↔ `smalruby.app`）。
+    GA4 の「Search Console」のレポート（Google のオーガニック検索の語・ランディング ページ）で、検索から来た人のその後を見られる。
 
 ## 入れた・入れる案
 
