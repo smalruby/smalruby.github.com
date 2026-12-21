@@ -39,6 +39,8 @@ section.alt{background:var(--soft)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
 .hero .en{color:#fff;opacity:.85}
 .hero p.lead{font-size:18px;max-width:32em}
+.hero .hero-sub{font-size:15px;margin:14px 0 0;max-width:36em}
+.hero .hero-sub a{color:#fff;font-weight:700}
 .cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;margin:8px 10px 0 0;border:0;cursor:pointer}
 .cta.pri{background:var(--accent);color:#1F2A24}
 .cta.sec{background:transparent;color:#fff;border:2px solid #fff}
