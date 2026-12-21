@@ -25,7 +25,7 @@
   - GTM のトリガー「Click - data-ga のリンク」（リンクのクリック。変数「CTA - data-ga」が空でないとき）が、タグ「GA4 - cta_click」を動かし、GA4 にイベント `cta_click` を送る。パラメータは `cta`（`data-ga` の値）・`link_url`・`link_text`。
   - GA4 では、カスタム ディメンション `cta`（イベントの範囲）で、ボタンごとの数を見る（レポートの「イベント」→ `cta_click`、または探索で `cta` を行に置く）。
   - 名前は `<ページ>_<何>` の英小文字と `_`（例 `dojo_apply`・`teachers_book`）。同じ行き先でもページで分けたいときは名前を分ける。個人を特定する値は入れない。
-  - いまの名前: `consult_form`・`dojo_apply`・`dojo_line`・`dojo_map`・`support_join`・`en_try`・`en_star`・`en_issues`・`en_ja`・`teachers_assignments`・`teachers_assignments_es`・`teachers_assignments_jhs`・`teachers_assignments_hs`・`teachers_book`・`top_assignments`（トップの最初の画面）・`top_assignments_card`（トップの「授業のサポート」のカード）・`teachers_school_setup`。
+  - いまの名前: `consult_form`・`dojo_apply`・`dojo_line`・`dojo_map`・`support_join`・`en_try`・`en_star`・`en_issues`・`en_ja`・`teachers_assignments`・`teachers_assignments_es`・`teachers_assignments_jhs`・`teachers_assignments_hs`・`teachers_book`・`top_assignments`（トップの最初の画面）・`top_assignments_card`（トップの「授業のサポート」のカード）・`teachers_school_setup`・`teachers_artec_rental`（/teachers/ の準備の手順から、アーテック社のロボットの学校向けのレンタルへ）。
     足の X へのリンクは、どのページでも `footer_x`（どのページで押されたかは、GA4 のページの場所で分ける。X の使い方は [x.md](x.md)）。
 - **どこまで読まれたか**: 節（`section`）に `data-ga-section="<ページ>_<節>"` を付けると、`site.js` が、その節が初めて画面に入ったとき（節の半分、または画面の 4 割を節が占めたとき）に 1 回だけ、dataLayer に `{event: 'section_view', section: <名前>}` を送る。
   - GTM のトリガー「CE - section_view」（カスタム イベント）が、タグ「GA4 - section_view」を動かし、GA4 にイベント `section_view` を送る。パラメータは `section`（データレイヤー変数「DLV - section」）。
