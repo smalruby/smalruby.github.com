@@ -35,6 +35,25 @@
   - GA4 では、カスタム ディメンション `section`（イベントの範囲）で、節ごとの数を見る。頭の節（`<ページ>_top`）の数を分母にすると、どこで読むのをやめたかが分かる。
   - いまの名前: `teachers_top`・`teachers_materials`・`teachers_setup`・`teachers_support`・`teachers_book`。
 
+## 催しで配る URL と QR
+
+研修・研究会・大会で配る資料には、教材の置き場への直接のリンクではなく、UTM を付けた `/teachers/` の URL を載せる。何人が開いたかと、そのあと何を押したかを数えるため。
+`/teachers/` からは、標準課題（smalruby.app/assignments/）と「学校で導入する」（smalruby.app/school/）へ進める。
+
+- 形: `https://smalruby.jp/teachers/?utm_source=<主催>&utm_medium=event&utm_campaign=<催しと年>`
+  - どれも英小文字と数字だけにする。GA4 は大文字と小文字を別のものとして数える。
+  - 催しごとに `utm_campaign` を変える。配ったあとは変えない（紙の QR は直せない）。
+
+| 催し | URL | QR |
+|---|---|---|
+| 第 53 回 全日本教育工学研究協議会 全国大会（相模原大会・2027 年 11 月 5〜6 日） | `https://smalruby.jp/teachers/?utm_source=jaet&utm_medium=event&utm_campaign=jaet2027` | [SVG](qr/jaet2027.svg)（印刷用）・[PNG](qr/jaet2027.png)（スライド用） |
+
+- **QR の作り方**: `npx qrcode@1.5.4 -t svg -o _docs/qr/<utm_campaign>.svg "<URL>"`（PNG は `-t png -w 1200`）。まわりの白い余白は消さない。配る前に、スマホで読んで `/teachers/` が開くことを確かめる。
+- **数の見方**（GA4 の smalruby.jp。期間は催しの日から 2 週間ほど）:
+  1. 来た数: レポートの「トラフィック獲得」で、行を「セッションのキャンペーン」にし、`jaet2027` の行のセッションを見る。
+  2. そのあとに押したリンク: 探索（自由形式）で、フィルタを「セッションのキャンペーン = `jaet2027`」と「イベント名 = `cta_click`」、行を `cta`、値を「イベント数」にする。
+  3. 確かめのために自分で開いた分も入るので、配る前に開いた数は引いて考える。
+
 ## 新しいページを足すとき
 
 1. 既にあるページ（例: `teachers/index.html`）を写して、`<title>`・`description`・`canonical`・`og:*` を直す。
