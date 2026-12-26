@@ -6,6 +6,7 @@
 |---|---|---|
 | `/` | だれでも（入口） | ビジョン・入口のボタン（学校の先生へ・CoderDojo）・信頼の根拠・活動・次の CoderDojo・私たちについて（法人情報・公告）・ご支援の入口・お問い合わせ |
 | `/teachers/` | P2 先生 | プログラミングの授業で使える教材・学校で使うための準備・教員研修と授業のサポート・書籍 |
+| `/teachers/course-of-study/` | P2 先生 | 学習指導要領でのプログラミング教育・情報教育の要点（いまの版と、次の版の答申）と、スモウルビーの教材で学べるところ・足りないところ。下の「学習指導要領のページ」の手順で直す |
 | `/coderdojo/` | P1 保護者 | 次の開催日・会場・どんなところ・1 日の流れ・作品・よくある質問・毎月のようす・メンター |
 | `/support/` | P3 支援者 | 賛助会員・1 年の費用・ご寄付・メンター・会員の種類・エンジニアの方へ |
 | `/en/` | P4 英語圏の開発者 | 英語の紹介。ブロックと Ruby が入れかわる動画・仕組み・授業での使われ方・オープンソース・私たちについて |
@@ -42,6 +43,21 @@
 3. 中身は [design-system.md](design-system.md) の部品で組む。新しい部品が要るときは、`site.css` に足し、design-system.md にも書く。
 4. `sitemap.xml` に URL を足す。
 5. 構造化データ（JSON-LD）が合うものがあれば足す（Organization・Event・FAQPage・Book など）。中身はページの文とそろえる。
+
+## 学習指導要領のページ（`/teachers/course-of-study/`）
+
+- **`teachers/course-of-study/index.html` は手で直さない。** 中身は `_tools/course-of-study/data.json`、形は `_tools/course-of-study/template.html` を直し、
+  `node _tools/course-of-study/build.mjs` で作り直す。そろっているかは `node _tools/course-of-study/build.mjs --check` で確かめる。
+- 判定（`state`）は `full`（授業の資料とレッスン）・`lesson`（レッスンがある）・`part`（一部だけ）・`prep`（準備中）・`none`（まだ無い）。
+  公開している教材だけで決め、準備中のものを「できた」に数えない。`part` は、足りないことを `note` に必ず書く。
+- **判定を変えるときは、`history` の先頭に 1 件足す。** `changes` に `{"id": "<項目の id>", "from": "<前の判定>"}` を書くと、
+  表の横に「○ 年 ○ 月に『…』から変更」が出る。「○ 年 ○ 月 ○ 日 時点の状況です」も、先頭の日付から作る。
+  - `text` には、何を・なぜ変えたかを書く。判定を下げたとき・まちがいを直したときも書く。誤字の直しは書かない。
+  - 項目の `id` は変えない・使い回さない（履歴が指しているため）。
+- 判定は、AI が下調べをし、スモウルビーの開発者が確かめてから載せる（ページにもそう書いてある）。
+- 見直すのは、教材を公開したときと、国の文書が変わったとき。次の学習指導要領が告示されたら、答申をもとにした版を作り直す。
+- 計測の名前: `teachers_course_of_study`（/teachers/ からの入口）・`cos_material`・`cos_source`・`cos_assignments`・`cos_contact`。
+  節は `cos_top`・`cos_points`・`cos_coverage`・`cos_schedule`・`cos_sources`・`cos_about`。
 
 ## 英語のページ（`/en/`）
 
