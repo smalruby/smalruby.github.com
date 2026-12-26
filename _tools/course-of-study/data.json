@@ -1,0 +1,463 @@
+{
+  "materials": {
+    "kyou-kara-programmer": {
+      "name": "きょうからプログラマー",
+      "url": "https://smalruby.app/assignments/kyou-kara-programmer/teacher/"
+    },
+    "seitakakkei-wo-kakou": {
+      "name": "正多角形をかこう",
+      "url": "https://smalruby.app/?lesson=seitakakkei-wo-kakou"
+    },
+    "manpokei-wo-tsukurou": {
+      "name": "マイクロビットで万歩計をつくろう",
+      "url": "https://smalruby.app/?lesson=manpokei-wo-tsukurou"
+    },
+    "catch-game-wo-tsukurou": {
+      "name": "キャッチゲームをつくろう",
+      "url": "https://smalruby.app/?lesson=catch-game-wo-tsukurou"
+    },
+    "rizumu-wo-tsukurou": {
+      "name": "リズムをつくろう",
+      "url": "https://smalruby.app/?lesson=rizumu-wo-tsukurou"
+    },
+    "sensor-control": {
+      "name": "計測・制御（10 時間）",
+      "url": "https://smalruby.app/assignments/sensor-control/teacher/"
+    },
+    "chat": {
+      "name": "チャットを作ろう（8 時間）",
+      "url": "https://smalruby.app/assignments/chat/teacher/"
+    },
+    "koshien": {
+      "name": "スモウルビー甲子園（2 時間）",
+      "url": "https://smalruby.app/assignments/koshien/teacher/"
+    }
+  },
+  "schools": [
+    {
+      "id": "es",
+      "name": "小学校",
+      "now": {
+        "title": "各教科の中で、プログラミングを体験する",
+        "points": [
+          "教科ではありません。各教科等の学習の中で、計画的に行います。",
+          "ねらいは、言語や技能を覚えることではなく、論理的に考える力を育てることです。",
+          "どの学年・教科で行うかは、学校が決めます。算数 5 年・理科 6 年・総合は例です。"
+        ],
+        "source": "小学校学習指導要領（平成 29 年告示）p.22・92・110・182、解説 総則編 p.85〜86",
+        "items": [
+          {
+            "id": "es-now-1",
+            "area": "総則",
+            "learn": "プログラミングを体験し、論理的に考える",
+            "state": "lesson",
+            "materials": [
+              "kyou-kara-programmer"
+            ],
+            "note": "先生用の資料は、最初の 1 時間分だけです。"
+          },
+          {
+            "id": "es-now-2",
+            "area": "算数 5 年",
+            "learn": "正多角形をかく",
+            "state": "lesson",
+            "materials": [
+              "seitakakkei-wo-kakou"
+            ],
+            "note": "授業用の資料は準備中です。"
+          },
+          {
+            "id": "es-now-3",
+            "area": "理科 6 年",
+            "learn": "条件で動きが変わる（電気の利用）",
+            "state": "part",
+            "materials": [
+              "manpokei-wo-tsukurou"
+            ],
+            "note": "センサーと LED は体験できます。発電・蓄電の実験と、電気を効率よく使う場面は、理科の教材で補ってください。"
+          },
+          {
+            "id": "es-now-4",
+            "area": "総合",
+            "learn": "探究の中に、プログラミングを位置付ける",
+            "state": "part",
+            "materials": [
+              "catch-game-wo-tsukurou"
+            ],
+            "note": "作るレッスンはあります。課題を見つけて調べ、まとめるまでの流れは、学校の計画で補ってください。"
+          }
+        ]
+      },
+      "next": {
+        "title": "総合に「情報の領域」ができ、3 年生から学ぶ",
+        "points": [
+          "総合的な探究の時間に、情報の領域が足されます。3・4 年は年 30、5・6 年は年 35 単位時間の案です。",
+          "プログラミングだけでなく、AI・データ・権利・メディアリテラシーを 4 年かけて学びます。",
+          "国が、そのまま使える授業動画つきの教材を作り始めています。"
+        ],
+        "source": "答申（令和 8 年 12 月 24 日）本文 PDF 81・245・255〜256 頁、資料編 110〜113 頁",
+        "items": [
+          {
+            "id": "es-next-1",
+            "area": "小 3",
+            "learn": "命令の順番。リズムを作る",
+            "state": "lesson",
+            "materials": [
+              "kyou-kara-programmer",
+              "rizumu-wo-tsukurou"
+            ],
+            "note": ""
+          },
+          {
+            "id": "es-next-2",
+            "area": "小 4",
+            "learn": "センサーやスイッチで動く仕組み。不具合を直す",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          },
+          {
+            "id": "es-next-3",
+            "area": "小 5",
+            "learn": "条件・くり返し",
+            "state": "lesson",
+            "materials": [
+              "kyou-kara-programmer",
+              "seitakakkei-wo-kakou"
+            ],
+            "note": "手順を図にする学習は、中学校の教材にだけあります。"
+          },
+          {
+            "id": "es-next-4",
+            "area": "小 5",
+            "learn": "センサーの値でロボットを動かす",
+            "state": "part",
+            "materials": [
+              "manpokei-wo-tsukurou"
+            ],
+            "note": "センサーの値は使えます。ロボットを動かすレッスンは、まだありません。"
+          },
+          {
+            "id": "es-next-5",
+            "area": "小 5",
+            "learn": "画像を見分ける AI の仕組みとまちがい",
+            "state": "none",
+            "materials": [],
+            "note": "画像を見分ける AI とつなぐ機能はあります。レッスンはまだありません。"
+          },
+          {
+            "id": "es-next-6",
+            "area": "小 6",
+            "learn": "並べ替え・検索の手順を比べる",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          },
+          {
+            "id": "es-next-7",
+            "area": "小 6",
+            "learn": "動作に反応する、複数のプログラム",
+            "state": "part",
+            "materials": [
+              "catch-game-wo-tsukurou"
+            ],
+            "note": "合図で動くゲームは作れます。ガイドブックのように調べたことをまとめる題材は、まだありません。"
+          },
+          {
+            "id": "es-next-8",
+            "area": "小 6",
+            "learn": "生成 AI の答えを比べ、人が確かめる",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          },
+          {
+            "id": "es-next-9",
+            "area": "3〜6 年",
+            "learn": "データ・情報デザイン",
+            "state": "none",
+            "materials": [],
+            "note": "表計算・スライドで学ぶ内容です。"
+          },
+          {
+            "id": "es-next-10",
+            "area": "3〜6 年",
+            "learn": "権利・ルール・メディアリテラシー",
+            "state": "none",
+            "materials": [],
+            "note": "文部科学省の情報モラル教育の資料を使ってください。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jhs",
+      "name": "中学校",
+      "now": {
+        "title": "技術分野の「D 情報の技術」で、全員が学ぶ",
+        "points": [
+          "中身は (1)〜(4) の 4 つ。プログラミングは (2) 双方向性のあるコンテンツと、(3) 計測・制御です。",
+          "どちらも、課題を見つけ、設計し、作り、評価して直すまでが学習です。",
+          "何年生で何時間行うかは、学校が決めます。"
+        ],
+        "source": "中学校学習指導要領（平成 29 年告示）p.132〜136、解説 技術・家庭編",
+        "items": [
+          {
+            "id": "jhs-now-1",
+            "area": "D (1)",
+            "learn": "情報の技術の原理・デジタル化・セキュリティ",
+            "state": "part",
+            "materials": [
+              "sensor-control"
+            ],
+            "note": "アナログからデジタルへの変換にふれます。情報の量・通信の仕組み・知的財産は、教科書で補ってください。"
+          },
+          {
+            "id": "jhs-now-2",
+            "area": "D (2)",
+            "learn": "ネットワークを利用した双方向性のあるコンテンツ",
+            "state": "full",
+            "materials": [
+              "chat"
+            ],
+            "note": "ネットワークの機器の構成と、個人情報の保護は、教科書で補ってください。"
+          },
+          {
+            "id": "jhs-now-3",
+            "area": "D (3)",
+            "learn": "計測・制御",
+            "state": "full",
+            "materials": [
+              "sensor-control"
+            ],
+            "note": "実物を動かすには、アーテックロボが要ります。"
+          },
+          {
+            "id": "jhs-now-4",
+            "area": "D (4)",
+            "learn": "社会の発展と情報の技術",
+            "state": "part",
+            "materials": [
+              "chat",
+              "sensor-control"
+            ],
+            "note": "最後の時間に、安全・環境・経済の目で見直します。これからの技術の在り方を話し合う時間は、別に要ります。"
+          }
+        ]
+      },
+      "next": {
+        "title": "「情報・技術科」ができ、情報技術を 3 年間で学ぶ",
+        "points": [
+          "技術分野をもとに、新しい教科ができます。1・2 年は年 70、3 年は年 35 単位時間の案です。",
+          "情報技術は「表現とデジタル化」「プログラミングと自動化」「情報基盤とシステム化」の 3 つです。",
+          "材料加工・生物育成・エネルギー変換も続き、組み合わせて作る「技術の統合」が加わります。"
+        ],
+        "source": "答申（令和 8 年 12 月 24 日）本文 PDF 81・246・257〜259 頁、資料編 121〜126 頁",
+        "items": [
+          {
+            "id": "jhs-next-1",
+            "area": "中 1",
+            "learn": "データの集め方と分析。デジタル化",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          },
+          {
+            "id": "jhs-next-2",
+            "area": "中 1",
+            "learn": "AI の仕組みと指示。フェイクと権利",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          },
+          {
+            "id": "jhs-next-3",
+            "area": "中 1",
+            "learn": "情報を伝えるアプリを作る",
+            "state": "part",
+            "materials": [
+              "chat"
+            ],
+            "note": "使う人の目で評価して直す流れは使えます。調査と画面の設計は補ってください。"
+          },
+          {
+            "id": "jhs-next-4",
+            "area": "中 2",
+            "learn": "アクティビティ図・変数・リスト・デバッグ",
+            "state": "full",
+            "materials": [
+              "chat"
+            ],
+            "note": ""
+          },
+          {
+            "id": "jhs-next-5",
+            "area": "中 2",
+            "learn": "計測・制御。センサーの値で動くロボット",
+            "state": "full",
+            "materials": [
+              "sensor-control"
+            ],
+            "note": "いまの教材は中 3 向けです。"
+          },
+          {
+            "id": "jhs-next-6",
+            "area": "中 2",
+            "learn": "2 進数・ネットワークの構成・認証",
+            "state": "part",
+            "materials": [
+              "chat"
+            ],
+            "note": "合言葉を使う改良だけがあります。仕組みは補ってください。"
+          },
+          {
+            "id": "jhs-next-7",
+            "area": "中 3",
+            "learn": "ネットワークでつながる IoT を作る",
+            "state": "part",
+            "materials": [
+              "sensor-control"
+            ],
+            "note": "第 5 時の 1 時間で、はなれた場所からの計測・制御を学びます。"
+          },
+          {
+            "id": "jhs-next-8",
+            "area": "中 3",
+            "learn": "外部のサービスとデータをやり取りする",
+            "state": "none",
+            "materials": [],
+            "note": "教室の中の通信はできます。天気や地図のサービスとの連携は、まだありません。"
+          },
+          {
+            "id": "jhs-next-9",
+            "area": "中 3",
+            "learn": "AI の悪用・メディアの役割・社会の仕組み",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          },
+          {
+            "id": "jhs-next-10",
+            "area": "中 3",
+            "learn": "技術の統合",
+            "state": "part",
+            "materials": [
+              "sensor-control"
+            ],
+            "note": "5 時間の問題解決があります。材料加工や生物育成と組み合わせる題材は、まだありません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hs",
+      "name": "高校",
+      "now": {
+        "title": "「情報Ⅰ」を全員が学び、共通テストにも出る",
+        "points": [
+          "全員が学ぶ情報Ⅰ（2 単位）と、選択の情報Ⅱがあります。",
+          "情報Ⅰは (1)〜(4) の 4 つ。プログラミングは (3) です。",
+          "プログラミングのほかに、情報デザイン・ネットワーク・データの活用も同じ重さで学びます。"
+        ],
+        "source": "高等学校学習指導要領（平成 30 年告示）p.190〜192、解説 情報編 p.8",
+        "items": [
+          {
+            "id": "hs-now-1",
+            "area": "情報Ⅰ (1)",
+            "learn": "情報社会の問題解決",
+            "state": "none",
+            "materials": [],
+            "note": "文部科学省の教員研修用教材 第 1 章が使えます。"
+          },
+          {
+            "id": "hs-now-2",
+            "area": "情報Ⅰ (2)",
+            "learn": "コミュニケーションと情報デザイン",
+            "state": "none",
+            "materials": [],
+            "note": "同じ教材の第 2 章が使えます。"
+          },
+          {
+            "id": "hs-now-3",
+            "area": "情報Ⅰ (3)",
+            "learn": "コンピュータとプログラミング",
+            "state": "part",
+            "materials": [
+              "koshien"
+            ],
+            "note": "2 時間の特別授業があります。共通テストと同じ書き方で学ぶ単元は準備中です。"
+          },
+          {
+            "id": "hs-now-4",
+            "area": "情報Ⅰ (4)",
+            "learn": "情報通信ネットワークとデータの活用",
+            "state": "prep",
+            "materials": [],
+            "note": "メッシュでデータを集める単元を準備しています。"
+          }
+        ]
+      },
+      "next": {
+        "title": "情報Ⅰを組みかえ、AI・データ・探究を厚くする",
+        "points": [
+          "情報Ⅰ（全員）と情報Ⅱ（選択）の形は続きます。",
+          "情報Ⅰは (1)〜(5) になり、AI はすべての項目で扱います。",
+          "(5) で、実際の社会の課題を、最初から最後まで解きます。"
+        ],
+        "source": "答申（令和 8 年 12 月 24 日）本文 PDF 247 頁、資料編 101・131〜133 頁",
+        "items": [
+          {
+            "id": "hs-next-1",
+            "area": "情報Ⅰ (1)",
+            "learn": "情報の仕組みと社会。AI の仕組みと限界",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          },
+          {
+            "id": "hs-next-2",
+            "area": "情報Ⅰ (2)",
+            "learn": "情報デザインとデザイン思考",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          },
+          {
+            "id": "hs-next-3",
+            "area": "情報Ⅰ (3)",
+            "learn": "データ分析とモデル化・シミュレーション",
+            "state": "prep",
+            "materials": [],
+            "note": "データを集めて分析する単元を準備しています。"
+          },
+          {
+            "id": "hs-next-4",
+            "area": "情報Ⅰ (4)",
+            "learn": "アルゴリズムとシステム開発",
+            "state": "part",
+            "materials": [
+              "koshien"
+            ],
+            "note": "アルゴリズムの入口だけです。データベースと、設計から評価までの開発は、まだありません。"
+          },
+          {
+            "id": "hs-next-5",
+            "area": "情報Ⅰ (5)",
+            "learn": "PBL による課題解決の実践",
+            "state": "none",
+            "materials": [],
+            "note": ""
+          }
+        ]
+      }
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-26",
+      "kind": "作成",
+      "text": "いまの学習指導要領と、次の学習指導要領の答申（2026 年 12 月 24 日）をもとに、はじめの版を作りました。",
+      "changes": []
+    }
+  ]
+}
